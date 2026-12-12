@@ -1,4 +1,4 @@
-# hw02-profile
+# დავალება 2
 
 ## Output of `node profile.js`
 
