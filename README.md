@@ -1,7 +1,5 @@
 # hw02-profile
 
-My profile card for the 10x Front-End course (lecture 2: variables, data types, output).
-
 ## Output of `node profile.js`
 
 ```
